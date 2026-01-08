@@ -1,153 +1,125 @@
 # NotebookLM Pro Tree
 
-A Chrome extension that transforms Google's NotebookLM from a simple list into a robust Project Management Dashboard.
+GoogleのNotebookLMをシンプルなリストから高機能なプロジェクト管理ダッシュボードへと進化させるChrome拡張機能です。
 
-Stop scrolling through endless flat lists. Organize your sources into nested trees, manage complex projects with advanced tasks, multi-window workflows, and focus with Zen Mode.
+延々とスクロールする平坦なリストとはさよなら。ソースをネストされたツリー構造で整理し、高度なタスク管理、マルチウィンドウワークフロー、そしてZenモードで集中できます。
 
+## Chrome拡張機能のインストール方法
 
+### 手順1: 拡張機能ファイルをダウンロード
 
-## Critical Warnings ⚠️
+1. このリポジトリの緑色の「Code」ボタンをクリック
+2. 「Download ZIP」を選択してダウンロード
+3. ダウンロードしたZIPファイルを解凍（展開）
 
-Uninstalling Deletes Data: This extension uses Local Storage for privacy and speed. If you remove/uninstall the extension, your folders and tasks will be deleted instantly by Chrome.
+### 手順2: Chromeで開発者モードを有効化
 
-Solution: Always use the Export button to save a backup JSON file before reinstalling or moving to a new computer.
+1. Chromeを開く
+2. アドレスバーに `chrome://extensions` と入力してEnter
+3. 画面右上の「**デベロッパーモード**」をオンにする
 
-Google Updates & Reliability: This extension works by "reading" the NotebookLM website. If Google updates their website, this extension may break.
+### 手順3: 拡張機能を読み込む
 
-Disclaimer: As this is a free, open-source project maintained in my spare time, I cannot guarantee immediate fixes if Google changes their code. Use this tool as a helpful enhancement, but keep your important data backed up.
+1. 左上に表示される「**パッケージ化されていない拡張機能を読み込む**」をクリック
+2. 先ほど解凍したフォルダを選択
+3. 拡張機能が一覧に追加されたらインストール完了
 
-## Project Status & Disclaimer 🚧
-Please Read: I am a Construction Project Manager, not a professional software developer. I built this tool because I needed it for my own daily workflow.
+### 手順4: 使用開始
 
-"Works on My Machine": This update (v17.9) is stable for my personal use, but it has not been battle-tested on every possible browser configuration.
+1. [NotebookLM](https://notebooklm.google.com/) を開く
+2. 新しい「プロジェクトダッシュボード」インターフェースが表示されます
 
-Experimental Features: The multi-window system and DOM observers are complex. You may encounter bugs I haven't seen.
+## 重要な注意事項
 
-Feedback: If you find a bug, please open an issue on GitHub!
+### データの保存について
 
-## New in v17.9: The Productivity Suite 🚀
-Transformed NotebookLM into a multi-window workspace. This update (consolidating v17.6–v17.9) brings major workflow improvements:
+- この拡張機能はプライバシーと速度を重視し、**ローカルストレージ**を使用しています
+- 拡張機能をアンインストールすると、フォルダやタスクのデータは**即座に削除**されます
+- **対策**: 再インストールやPC移行の前に、必ず「エクスポート」ボタンでバックアップJSONファイルを保存してください
 
-Pop-out Notes: Open any note in a floating window for side-by-side reference while you write. The pop-outs preserve formatting (read-only) and sync with your Light/Dark theme.
+### Googleのアップデートについて
 
-Smart Tasks & Quick Capture: Select text in any note to instantly see a "Create Task" button. This creates a task linked directly to that source note.
+- この拡張機能はNotebookLMのウェブサイトを読み取って動作します
+- Googleがサイトを更新すると、拡張機能が動作しなくなる可能性があります
+- 重要なデータは常にバックアップを取っておくことをお勧めします
 
-Advanced Task Management: Organize tasks into Custom Sections (collapsible groups), add Due Dates with quick-select options, and include rich Descriptions.
+## 機能紹介
 
-Graceful Stability: A new self-healing engine that disables specific broken features individually instead of crashing the whole extension if Google updates their code.
+### 生産性・ワークフロー
 
-## Features
-**Productivity & Workflow** 📋 
+- **マルチウィンドウ対応** — ノートのポップアウトアイコンをクリックして別ウィンドウで開けます。デュアルモニター環境に最適
+- **統合タスクマネージャー** — 完全なプロジェクト管理ツール内蔵
+  - セクション: タスクをフェーズごとにグループ化（例：「リサーチ」「下書き」「レビュー」）
+  - スマートリンク: ノートから作成したタスクは元のソースへのリンクアイコン付き
+  - 優先度: タスクにフラグ（赤/黄/青）を付けて、優先度や期日でソート
+- **Zenモード** — AIチャットやサイドバーを非表示にして、読み書きに集中
 
-*   **Multi-Window Workflow** — Click the "Pop-out" icon on any note in the Studio panel to open it in a separate window. Perfect for dual-monitor setups.
+### 整理機能
 
-*   **Integrated Task Manager** — A complete project management tool built right into the interface:
-    *   **Sections:** Group tasks by phase (e.g., "Research," "Drafting," "Review").
-    *   **Smart Links:** Tasks created from notes include a "Link" icon that filters your view to the original source.
-    *   **Priorities:** Flag tasks (Red/Yellow/Blue) and sort by Priority or Due Date.
+- **ネストフォルダ** — ソース、ノート、生成物（音声概要、FAQなど）を深い階層構造で整理
+- **ピン留め** — 重要な資料をリストの先頭に固定
+- **カラーコーディング** — フォルダに色を付けて視覚的に整理
+- **一括選択** — マスターチェックボックスでフォルダ内や全体のソースを一括選択/解除
 
-*   **"Zen Mode"** — Toggle the UI to hide the AI chat and sidebars for a distraction-free reading/writing studio.
+### 高度な検索
 
+- **コンテンツインデックス** — タイトルだけでなく、ノートの本文も検索可能
+- **スマート圧縮** — LZ-String圧縮により、最大5MBの検索インデックスをパフォーマンスを落とさずにローカル保存
 
- **Organization** 📂
+### 信頼性
 
-*   **Nested Folders** — Create deep structures for Sources, Notes, and Generated Artifacts (Audio Overviews, FAQs, etc.).
+- **ローカルファースト設計** — ネットワーク遅延ゼロ。すべてのデータはデバイス上に保存
+- **グレースフルデグラデーション** — サイト更新で一部機能が動作しなくなっても、他の機能は継続動作
+- **スタイル付きダイアログ** — テーマに合わせたスムーズな確認ダイアログ
 
-*   **Pinning** — Keep critical contracts or specs pinned to the top of your lists.
+## 使い方
 
-*   **Color Coding** — Assign colors to folders for visual organization.
+インストール後、NotebookLMに新しい「プロジェクトダッシュボード」が表示されます：
 
-*   **Bulk Select** — Master checkboxes to select/deselect all sources in a folder or the entire notebook instantly.
+- **クイックキャプチャ**: ノート内のテキストを選択 → 表示される「+」ボタンでタスク化
+- **ポップアウト**: Studioパネルのノートにホバー → 新しいウィンドウアイコンをクリック
+- **タスク詳細**: タスクの説明アイコンをクリックしてメモやコンテキストを追加
+- **一括操作**: フォルダのチェックボックスで複数ソースをAIコンテキストに一括追加
+- **エクスポート/インポート**: 設定のバックアップや別PCへの移行に使用
 
+## データ保存ガイド
 
-**Deep Search** 🔍 
+### データの保存場所
 
-*   **Content Indexing** — Search the actual text inside your notes, not just the titles.
+- **ローカルストレージ**: フォルダ、タスク、設定、検索インデックス
+- **自動同期なし**: フォルダはPC間で自動同期されません
+- **データ移行**: 別PCに移行する場合は「エクスポート」でJSONファイルを取得し、新PCで「インポート」
 
-    > **Note:** Indexing happens passively when you open a note.
+> **警告**: Chromeの「サイトデータ」や「Cookie」をクリアすると、フォルダデータが失われます。定期的にエクスポートしてバックアップしてください。
 
-*   **Smart Compression** — Uses LZ-String compression to store up to 5MB of search index data locally without impacting performance.
+## プライバシーとセキュリティ
 
+この拡張機能は**ローカルファースト**設計です：
 
-**Reliability** 🛡️ 
+- すべてのデータはブラウザのローカルストレージに保存
+- 分析データや使用状況は開発者に送信されません
+- オープンソース: コードを確認してデータが外部に送信されないことを検証できます
 
-*   **Local-First Architecture** — Zero network latency. All data lives on your device.
+詳細は [PRIVACY_POLICY.md](PRIVACY_POLICY.md) を参照してください。
 
-*   **Graceful Degradation** — If a feature fails due to a website update, the rest of the extension keeps working.
+## 既知の制限事項
 
-*   **Styled Dialogs** — Smooth, themed confirmation dialogs (no more jarring browser popups).
+- **ポップアウト編集**: ポップアウトウィンドウは現在読み取り専用です。編集はメインウィンドウで行ってください
+- **下線**: ノート内の下線は永続化されません（これはGoogle NotebookLMの問題です）
+- **シークレットモード**: シークレットモードでは拡張機能のメモリシステムが無効になります
 
-> **Note:** Each notebook has its own independent data. Tasks and Folders created in "Project A" won't clutter "Project B."
+## コントリビュート
 
+バグの報告や機能リクエストは、GitHubのIssueまたはPRでお願いします。
 
-## Installation
-### Load Unpacked (Developer Mode)
+## 作者
 
-1.  Download or clone this repository.
-2.  Open Chrome and go to `chrome://extensions`.
-3.  Enable **Developer mode** (toggle in top right).
-4.  Click **Load unpacked**.
-5.  Select the folder containing these extension files.
-6.  Navigate to NotebookLM and start organizing!
-
-## Usage
-Once installed, you'll see a new "Project Dashboard" interface injected into NotebookLM:
-
-*   **Quick Capture:** Highlight text in any note -> click the floating + button to turn it into a task.
-
-*   **Pop-out:** Hover over a note in the Studio panel -> click the New Window icon.
-
-*   **Task Details:** Click the Description icon on a task to add notes or context.
-
-*   **Bulk Actions:** Use the folder checkboxes to toggle multiple sources for the AI context window.
-
-*   **Export/Import:** Use these buttons to backup your structure or move it to a new computer.
-
-## Storage & Data Guide 💾 
-**Where Your Data Lives**
-
-Because v17.9 prioritizes speed and privacy, your data lives on your device:
-
-*   **Local Storage:** Folders, Tasks, Settings, and Search Index.
-
-*   **No Auto-Sync:** Folders do not sync automatically between computers.
-
-*   **Moving Data:** To move your setup to a laptop, use the Export button to get a JSON file, then Import on the new machine.
-
-> **Warning:** If you clear Chrome's "Site Data" or "Cookies," you will lose your folders. Export backups regularly.
-
-
-## Privacy & Security
-**This extension is Local-First:**
-
-*   **All data is stored in your browser's local storage.**
-
-*   **No analytics or usage data is sent to the developer.**
-
-*   **Open Source:** You can inspect the code to verify no data leaves your machine.
-
-See [PRIVACY_POLICY.md](PRIVACY_POLICY.md) for details.
-
-## Known Limitations
-
-*   **Pop-out Editing:** Pop-out windows are currently Read-Only. You must use the main window to edit text.
-
-*   **Underlining:** Underlining content in a note is not persistent (this is a Google NotebookLM issue, not the extension).
-
-*   **Incognito:** The extension's memory system is disabled in Incognito mode.
-
-
-## Contributing
-Found a bug or have a feature request? Open an issue or submit a PR.
-
-## Author
 Benju66
 
-## License
-GPLv3 License
+## ライセンス
 
-This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+GPLv3ライセンス
 
+このプログラムはフリーソフトウェアです。GNU General Public Licenseのバージョン3（またはそれ以降）の条件に従って、再配布および/または変更できます。
 
-Note: This ensures that any improvements made to this project must be shared back with the community.
-
+注: このライセンスにより、本プロジェクトへの改良は必ずコミュニティに還元されます。
